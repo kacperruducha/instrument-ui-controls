@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: review-flawed-synth
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A review that finds the planted problems in synth.html (waveform on a continuous slider, pan drawn as a
+  unipolar slider, pitch bend that doesn't return to centre, notes triggered on click instead of pointerdown,
+  filter type hidden in a dropdown, LFO depth knob with no value readout), keeps what works (the cutoff knob
+  with an exponential curve and an arc), and prioritises the changes. The file is not modified.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: knob-or-slider-phone
+expected_outcome: |
+  A short, reasoned answer: either control can work for cutoff, with the trade-offs on a phone (touch
+  targets, vertical drag, exponential curve, value readout); for the envelope, a group of sliders/faders
+  because the shape of the four values is information. Answers the question without a long lecture.

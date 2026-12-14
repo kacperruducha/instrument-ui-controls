@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: design-granular-sampler
+expected_outcome: |
+  A per-parameter recommendation that follows from the nature of each parameter: pitch as a bipolar control
+  with a visible centre, playback direction as a discrete 3-way choice (segmented / radio / stepped), freeze
+  as an immediate on/off toggle, grain size with a non-linear curve, and a live pitch bend that springs back
+  (ribbon, strip or wheel). Phone constraints (touch targets, no hover) shape the choices.
